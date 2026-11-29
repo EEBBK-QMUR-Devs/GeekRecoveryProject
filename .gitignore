@@ -1,0 +1,13 @@
+build/
+out/
+install/
+artifacts/
+share/
+external/
+*.o
+*.a
+*.so
+*.img
+*.img.xz
+*.cpio
+*.cpio.xz
